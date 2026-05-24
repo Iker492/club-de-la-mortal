@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ropa del Club | El Club de la Mortal</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .galeria-ropa {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .producto {
+            background: #242424;
+            border-radius: 15px;
+            overflow: hidden;
+            border: 1px solid #333;
+        }
+        .producto img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+        .producto-info {
+            padding: 15px;
+        }
+    </style>
+</head>
+<body style="background-color: #1a1a1a; color: #fff;">
+
+    <header>
+        <div style="padding: 20px;">
+            <a href="index.html" style="color: #8e44ad; text-decoration: none; font-weight: bold;">← Volver al Inicio</a>
+        </div>
+        <h1>La Ropa del Club</h1>
+        <p>Entrená con toda la onda de la Mortal</p>
+    </header>
+
+    <main class="galeria-ropa">
+        <div class="producto">
+            <img src="remera-negra.jpg" alt="Remera Club">
+            <div class="producto-info">
+                <h3>Remera Oficial</h3>
+                <p>Algodón premium - Logo bordado</p>
+            </div>
+        </div>
+
+        <div class="producto">
+            <img src="short-acro.jpg" alt="Short Club">
+            <div class="producto-info">
+                <h3>Short de Acro</h3>
+                <p>Máxima flexibilidad y resistencia</p>
+            </div>
+        </div>
+
+        <div class="producto">
+            <img src="buzo-club.jpg" alt="Buzo Club">
+            <div class="producto-info">
+                <h3>Buzo Oversize</h3>
+                <p>Ideal para el pre-calentamiento</p>
+            </div>
+        </div>
+    </main>
+
+    <footer style="text-align: center; margin-top: 40px; padding-bottom: 50px;">
+        <p>Consultá talles y stock por WhatsApp</p>
+        <a href="https://wa.me/5491150202010?text=Hola!%20Quiero%20consultar%20por%20la%20ropa" target="_blank" class="btn-redes btn-wssp-inicio">
+            Pedir por WhatsApp
+        </a>
+    </footer>
+
+</body>
+</html>

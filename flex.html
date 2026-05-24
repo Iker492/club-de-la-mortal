@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flexibilidad Activa y en Volumen | El Club de la Mortal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="contenedor-clase-individual">
+        
+        <button class="btn-volver" onclick="window.history.back()">← Volver al Inicio</button>
+        
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; gap: 15px;">
+            <div>
+                <h1>Flexibilidad Activa</h1>
+                <p class="desc-principal" style="margin: 5px 0 0 0;">Rango de movimiento y control corporal</p>
+            </div>
+            <img src="club.png" alt="Logo" style="width: 80px; height: auto; border-radius: 50%;">
+        </div>
+
+        <h3 style="color: var(--verde-logo); border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 10px; margin-top: 30px;">
+            Horarios y Profesores
+        </h3>
+
+        <div class="grilla-horarios">
+            
+            <div class="dia-col">
+                <h4>Martes</h4>
+                <p><strong>16:00 - 17:30</strong><br>Flexibilidad Active (Caro Leuchi)</p>
+            </div>
+
+            <div class="dia-col">
+                <h4>Miércoles</h4>
+                <p><strong>14:00 - 15:30</strong><br>Flexibilidad en Volumen (Ceci Bazán)</p>
+            </div>
+
+            <div class="dia-col">
+                <h4>Jueves</h4>
+                <p><strong>16:00 - 17:30</strong><br>Flexibilidad Active (Vale Anton)</p>
+            </div>
+
+        </div>
+
+        <div style="margin-top: 40px; padding: 20px; background: rgba(142, 68, 173, 0.1); border-radius: 12px; border: 1px dashed var(--violeta-logo); text-align: center;">
+            <h4 style="margin: 0 0 10px 0; color: #fff;">Estado de los Cupos en Tiempo Real</h4>
+            
+            <a href="https://docs.google.com/spreadsheets/d/1tnVrca_2mQxmPTVCgj4Qzqkq-GRQK5fTxw35N5O6Uu0/edit?gid=801150032#gid=801150032" target="_blank" style="color: var(--verde-logo); text-decoration: none; font-weight: bold; display: inline-block; margin-bottom: 15px; font-size: 0.95rem;">
+                📊 Ver Planilla de Vacantes Disponibles →
+            </a>
+            
+            <p style="font-size: 0.85rem; color: #aaa; margin: 0;">
+                Revisá la planilla antes de enviar tu mensaje para asegurarte de que quede espacio en tu grupo.
+            </p>
+        </div>
+
+        <div style="text-align: center; margin-top: 30px;">
+            <a href="https://wa.me/5491150202010?text=Hola!%20Vi%20los%20cupos%20en%20la%20web%20y%20quiero%20anotarme%20en%20Flexibilidad" target="_blank" style="text-decoration: none; display: inline-block;">
+                <button class="btn-whatsapp">Reservar mi lugar por WhatsApp 📲</button>
+            </a>
+        </div>
+
+    </div>
+
+</body>
+</html>
